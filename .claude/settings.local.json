@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mongosh --quiet --eval \"db = db.getSiblingDB\\('electricity-billing'\\); db.users.findOne\\({email: /akanksha/i}\\)\")",
+      "Bash(mongosh --quiet --eval \"db = db.getSiblingDB\\('electricity-billing'\\); db.bills.findOne\\(\\)\")",
+      "Bash(mongosh --quiet --eval \"db = db.getSiblingDB\\('electricity-billing'\\); print\\('Collections:'\\); db.getCollectionNames\\(\\).forEach\\(c => print\\(c\\)\\); print\\('---Users:'\\); db.users.find\\({}\\).forEach\\(u => print\\(JSON.stringify\\({email: u.email, name: u.name, role: u.role, _id: u._id}\\)\\)\\)\")",
+      "Bash(mongosh --quiet --eval \"db.adminCommand\\('listDatabases'\\).databases.forEach\\(d => print\\(d.name\\)\\)\")",
+      "Bash(mongosh --quiet --eval ':*)"
+    ]
+  }
+}
